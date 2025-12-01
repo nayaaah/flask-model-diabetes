@@ -47,7 +47,7 @@ def predict():
             "status": "success",
             "message" : "Prediction"
         },
-        "data" : prediction.tolist()[0]
+        "data" : "Positive" if prediction.tolist()[0] == 1 else "Negative"
     })
 
 
